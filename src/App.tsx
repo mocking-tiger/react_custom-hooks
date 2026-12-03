@@ -2,7 +2,13 @@ import "./App.css";
 import { AppRoutes } from "./routes/AppRoutes";
 
 function App() {
-  return <AppRoutes />;
+  return (
+    <div className="App">
+      <main>
+        <AppRoutes />
+      </main>
+    </div>
+  );
 }
 
 export default App;
