@@ -1,9 +1,11 @@
 import { useInput } from "../hooks/use-input";
 
 const UseInput = () => {
-  // 1. そのまま取り込む
-  const userKimochi = useInput("元気");
+  // バリデーション条件設定
+  const maxLen = (value: string) => value.length <= 10;
 
+  // 1. そのまま取り込む
+  const userKimochi = useInput("元気", maxLen);
   // 2. 分割代入で取り込む
   const { value, onChange } = userKimochi;
 
