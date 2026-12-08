@@ -8,6 +8,7 @@ const HomePage = () => {
         <Link to="/use-input">1. useInput</Link>
         <Link to="/use-tabs">2. useTabs</Link>
         <Link to="/use-title">3. useTitle</Link>
+        <Link to="/use-click">4. useClick</Link>
       </div>
     </div>
   );
