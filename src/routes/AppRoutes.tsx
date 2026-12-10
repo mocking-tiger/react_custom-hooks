@@ -4,6 +4,7 @@ import UseInput from "../pages/UseInput";
 import UseTabs from "../pages/UseTabs";
 import UseTitle from "../pages/UseTitle";
 import UseClick from "../pages/UseClick";
+import UseConfirm from "../pages/UseConfirm";
 
 export const AppRoutes = () => {
   return (
@@ -13,6 +14,7 @@ export const AppRoutes = () => {
       <Route path="/use-tabs" element={<UseTabs />} />
       <Route path="/use-title" element={<UseTitle />} />
       <Route path="/use-click" element={<UseClick />} />
+      <Route path="/use-confirm" element={<UseConfirm />} />
     </Routes>
   );
 };
