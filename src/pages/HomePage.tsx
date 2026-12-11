@@ -10,6 +10,7 @@ const HomePage = () => {
         <Link to="/use-title">3. useTitle</Link>
         <Link to="/use-click">4. useClick</Link>
         <Link to="/use-confirm">5. useConfirm</Link>
+        <Link to="/use-prevent-leave">6. usePreventLeave</Link>
       </div>
     </div>
   );

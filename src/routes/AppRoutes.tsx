@@ -5,6 +5,7 @@ import UseTabs from "../pages/UseTabs";
 import UseTitle from "../pages/UseTitle";
 import UseClick from "../pages/UseClick";
 import UseConfirm from "../pages/UseConfirm";
+import UsePreventLeave from "../pages/UsePreventLeave";
 
 export const AppRoutes = () => {
   return (
@@ -15,6 +16,7 @@ export const AppRoutes = () => {
       <Route path="/use-title" element={<UseTitle />} />
       <Route path="/use-click" element={<UseClick />} />
       <Route path="/use-confirm" element={<UseConfirm />} />
+      <Route path="/use-prevent-leave" element={<UsePreventLeave />} />
     </Routes>
   );
 };
