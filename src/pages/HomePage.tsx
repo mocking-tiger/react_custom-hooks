@@ -11,6 +11,7 @@ const HomePage = () => {
         <Link to="/use-click">4. useClick</Link>
         <Link to="/use-confirm">5. useConfirm</Link>
         <Link to="/use-prevent-leave">6. usePreventLeave</Link>
+        <Link to="/use-before-leave">6. useBeforeLeave</Link>
       </div>
     </div>
   );
