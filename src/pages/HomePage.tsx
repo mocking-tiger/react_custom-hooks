@@ -13,6 +13,7 @@ const HomePage = () => {
         <Link to="/use-prevent-leave">6. usePreventLeave</Link>
         <Link to="/use-before-leave">6. useBeforeLeave</Link>
         <Link to="/use-fade-in">6. useFadeIn</Link>
+        <Link to="/use-network">6. useNetwork</Link>
       </div>
     </div>
   );

@@ -10,6 +10,7 @@ export const useFadeIn = <T extends HTMLElement>(
       element.current.style.transition = `opacity ${duration}s ease-in-out ${delay}s`;
       element.current.style.opacity = "1";
     }
+    // eslint-disable-next-line react-hooks/exhaustive-deps
   }, []);
   return {
     ref: element,

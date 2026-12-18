@@ -8,6 +8,7 @@ import UseConfirm from "../pages/UseConfirm";
 import UsePreventLeave from "../pages/UsePreventLeave";
 import UseBeforeLeave from "../pages/UseBeforeLeave";
 import UseFadeIn from "../pages/UseFadeIn";
+import UseNetwork from "../pages/UseNetwork";
 
 export const AppRoutes = () => {
   return (
@@ -21,6 +22,7 @@ export const AppRoutes = () => {
       <Route path="/use-prevent-leave" element={<UsePreventLeave />} />
       <Route path="/use-before-leave" element={<UseBeforeLeave />} />
       <Route path="/use-fade-in" element={<UseFadeIn />} />
+      <Route path="/use-network" element={<UseNetwork />} />
     </Routes>
   );
 };
