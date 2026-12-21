@@ -9,6 +9,7 @@ import UsePreventLeave from "../pages/UsePreventLeave";
 import UseBeforeLeave from "../pages/UseBeforeLeave";
 import UseFadeIn from "../pages/UseFadeIn";
 import UseNetwork from "../pages/UseNetwork";
+import UseScroll from "../pages/UseScroll";
 
 export const AppRoutes = () => {
   return (
@@ -23,6 +24,7 @@ export const AppRoutes = () => {
       <Route path="/use-before-leave" element={<UseBeforeLeave />} />
       <Route path="/use-fade-in" element={<UseFadeIn />} />
       <Route path="/use-network" element={<UseNetwork />} />
+      <Route path="/use-scroll" element={<UseScroll />} />
     </Routes>
   );
 };

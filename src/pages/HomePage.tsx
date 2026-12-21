@@ -11,9 +11,10 @@ const HomePage = () => {
         <Link to="/use-click">4. useClick</Link>
         <Link to="/use-confirm">5. useConfirm</Link>
         <Link to="/use-prevent-leave">6. usePreventLeave</Link>
-        <Link to="/use-before-leave">6. useBeforeLeave</Link>
-        <Link to="/use-fade-in">6. useFadeIn</Link>
-        <Link to="/use-network">6. useNetwork</Link>
+        <Link to="/use-before-leave">7. useBeforeLeave</Link>
+        <Link to="/use-fade-in">8. useFadeIn</Link>
+        <Link to="/use-network">9. useNetwork</Link>
+        <Link to="/use-scroll">10. useScroll</Link>
       </div>
     </div>
   );
