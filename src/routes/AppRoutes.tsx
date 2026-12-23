@@ -11,6 +11,7 @@ import UseFadeIn from "../pages/UseFadeIn";
 import UseNetwork from "../pages/UseNetwork";
 import UseScroll from "../pages/UseScroll";
 import UseFullScreen from "../pages/UseFullScreen";
+import UseNotification from "../pages/UseNotification";
 
 export const AppRoutes = () => {
   return (
@@ -27,6 +28,7 @@ export const AppRoutes = () => {
       <Route path="/use-network" element={<UseNetwork />} />
       <Route path="/use-scroll" element={<UseScroll />} />
       <Route path="/use-full-screen" element={<UseFullScreen />} />
+      <Route path="/use-notification" element={<UseNotification />} />
     </Routes>
   );
 };
