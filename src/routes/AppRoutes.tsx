@@ -12,6 +12,7 @@ import UseNetwork from "../pages/UseNetwork";
 import UseScroll from "../pages/UseScroll";
 import UseFullScreen from "../pages/UseFullScreen";
 import UseNotification from "../pages/UseNotification";
+import UseAxios from "../pages/UseAxios";
 
 export const AppRoutes = () => {
   return (
@@ -29,6 +30,7 @@ export const AppRoutes = () => {
       <Route path="/use-scroll" element={<UseScroll />} />
       <Route path="/use-full-screen" element={<UseFullScreen />} />
       <Route path="/use-notification" element={<UseNotification />} />
+      <Route path="/use-axios" element={<UseAxios />} />
     </Routes>
   );
 };

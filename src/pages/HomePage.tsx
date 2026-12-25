@@ -17,6 +17,7 @@ const HomePage = () => {
         <Link to="/use-scroll">10. useScroll</Link>
         <Link to="/use-full-screen">11. useFullScreen</Link>
         <Link to="/use-notification">12. useNotification</Link>
+        <Link to="/use-axios">13. useAxios</Link>
       </div>
     </div>
   );
